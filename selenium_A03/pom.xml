@@ -26,11 +26,7 @@
             <version>4.13.0</version>
         </dependency>
         
-        <dependency>
-    <groupId>ryu</groupId>
-    <artifactId>12</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
-</dependency>
+  
 
         <!-- Apache POI -->
         <dependency>
