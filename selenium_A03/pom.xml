@@ -8,6 +8,8 @@
     <groupId>org.techpy</groupId>
     <artifactId>selenium_A03</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    
+    
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
@@ -23,6 +25,12 @@
             <artifactId>selenium-java</artifactId>
             <version>4.13.0</version>
         </dependency>
+        
+        <dependency>
+    <groupId>ryu</groupId>
+    <artifactId>12</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+</dependency>
 
         <!-- Apache POI -->
         <dependency>
